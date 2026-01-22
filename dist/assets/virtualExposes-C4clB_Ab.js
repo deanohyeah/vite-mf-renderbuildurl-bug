@@ -1,0 +1,1 @@
+import{_ as r}from"./preload-helper-C1FmrZbK.js";const s={"./App":async()=>{const t=await r(()=>import("./App-DaKoPWfA.js").then(o=>o.a),[],import.meta.url),e={};return Object.assign(e,t),Object.defineProperty(e,"__esModule",{value:!0,enumerable:!1}),e}};export{s as default};

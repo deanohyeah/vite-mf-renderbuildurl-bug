@@ -5,8 +5,9 @@
 
 export function getRenderBuiltUrl({ basePath, federatedModuleName }) {
   // Returns a RenderBuiltAssetUrl function that expects (filename, options)
-  return (filename, { hostType }) => {
-    if (hostType === 'js') {
+  return (filename, options) => {
+    // note mf vite plugin does not pass options
+    if (options?.hostType === "js") {
       // For JS files, return a runtime function that will be called at runtime
       // to dynamically resolve URLs from window.REMOTE_URL_MAPPING
       return {
