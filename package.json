@@ -1,0 +1,19 @@
+{
+  "name": "vite-mf-renderbuildurl-bug",
+  "version": "1.0.0",
+  "description": "Minimal reproduction for @module-federation/vite renderBuiltUrl bug",
+  "type": "module",
+  "scripts": {
+    "build": "vite build",
+    "dev": "vite"
+  },
+  "dependencies": {
+    "react": "^19.0.0",
+    "react-dom": "^19.0.0"
+  },
+  "devDependencies": {
+    "@module-federation/vite": "1.9.5",
+    "@vitejs/plugin-react": "^5.1.2",
+    "vite": "^5.4.2"
+  }
+}
